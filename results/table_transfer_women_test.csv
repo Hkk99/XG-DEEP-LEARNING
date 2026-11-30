@@ -1,0 +1,10 @@
+model,trained on,seeds,logloss,auc,ece
+Logistic regression,men,1,0.3148,0.737,0.0156
+Logistic regression,women,1,0.3133,0.734,0.0133
+MLP (no positions),men,5,0.3147 ± 0.0006,0.740 ± 0.001,0.0219 ± 0.0024
+MLP (no positions),women,5,0.3132 ± 0.0006,0.737 ± 0.001,0.0176 ± 0.0025
+CNN,men,5,0.3134 ± 0.0026,0.746 ± 0.005,0.0168 ± 0.0020
+CNN,women,5,0.3119 ± 0.0026,0.748 ± 0.004,0.0175 ± 0.0082
+Set model (Transformer),men,5,0.3055 ± 0.0024,0.760 ± 0.005,0.0139 ± 0.0017
+Set model (Transformer),women,5,0.3028 ± 0.0029,0.765 ± 0.005,0.0161 ± 0.0010
+StatsBomb xG,StatsBomb (proprietary),1,0.2916,0.787,0.0211

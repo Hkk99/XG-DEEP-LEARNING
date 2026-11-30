@@ -1,0 +1,17 @@
+shot_id,case,match_id,competition,season,team,player,minute,body_part,outcome,goal,pred,statsbomb_xg
+69507fed-d2a1-4737-9d7a-4b9f72ab8ef6,Highest-xG misses,7543,FIFA World Cup,2018,Spain,Gerard Piqué Bernabéu,69,Left Foot,Blocked,0,0.84127694,0.69309485
+81bd5966-45cf-421b-be1c-aba8dd4adf19,Highest-xG misses,3754204,Premier League,2015/2016,Aston Villa,Micah Richards,58,Left Foot,Saved Off Target,0,0.7311214,0.70078385
+80186faf-de10-4c2d-8030-90775fa2df43,Highest-xG misses,3930162,UEFA Euro,2024,Denmark,Rasmus Winther Højlund,64,Right Foot,Saved,0,0.7266878,0.44749036
+2d0b44b4-7573-40e3-952f-bfe147f69924,Highest-xG misses,3753990,Premier League,2015/2016,Arsenal,Alex Iwobi,34,Right Foot,Blocked,0,0.71692204,0.34009302
+26ef739f-b65a-4993-936e-8717cf0cd7e7,Lowest-xG goals,3788748,UEFA Euro,2020,Czech Republic,Patrik Schick,51,Left Foot,Goal,1,0.008290078,0.008996101
+1ffca530-0326-4795-b8f4-522695215c52,Lowest-xG goals,69221,La Liga,2009/2010,Barcelona,Pedro Eliezer Rodríguez Ledesma,68,Left Foot,Goal,1,0.009950975,0.039511908
+d6955257-a1ed-4b64-a351-58e16eadc888,Lowest-xG goals,3754237,Premier League,2015/2016,Leicester City,Jamie Vardy,10,Head,Goal,1,0.012158399,0.012146741
+761292c1-1a1b-4114-89e7-29121615bf2c,Lowest-xG goals,70286,La Liga,2012/2013,Barcelona,Adriano Correia Claro,22,Right Foot,Goal,1,0.012239922,0.010048407
+35a02778-1976-464e-9037-0e5e47deeca4,Model >> StatsBomb,69250,La Liga,2009/2010,Barcelona,Lionel Andrés Messi Cuccittini,84,Left Foot,Off T,0,0.663978,0.24079898
+26e39720-a933-46f6-a41c-2e281dcfe736,Model >> StatsBomb,70224,La Liga,2011/2012,Barcelona,Lionel Andrés Messi Cuccittini,44,Right Foot,Saved,0,0.40940538,0.022866553
+2d0b44b4-7573-40e3-952f-bfe147f69924,Model >> StatsBomb,3753990,Premier League,2015/2016,Arsenal,Alex Iwobi,34,Right Foot,Blocked,0,0.71692204,0.34009302
+2c53b16a-862e-408b-905b-c7f296cccf69,Model >> StatsBomb,3754290,Premier League,2015/2016,Manchester City,Sergio Leonel Agüero del Castillo,88,Left Foot,Off T,0,0.42149043,0.04896859
+42c69812-6923-47a2-bc1a-d29084055389,Model << StatsBomb,3754208,Premier League,2015/2016,Liverpool,Roberto Firmino Barbosa de Oliveira,31,Right Foot,Goal,1,0.32469416,0.89169306
+ff8da3ef-c865-48eb-90be-b745007d2548,Model << StatsBomb,16056,La Liga,2018/2019,Barcelona,Arturo Erasmo Vidal Pardo,78,Right Foot,Goal,1,0.33038968,0.8558316
+0178fedf-9a46-4eec-8315-4af0422bb6e3,Model << StatsBomb,9717,La Liga,2017/2018,Barcelona,Luis Alberto Suárez Díaz,71,Right Foot,Goal,1,0.41239533,0.8915343
+40d0ec29-95ec-4f61-8cf7-f9da6d97fe4d,Model << StatsBomb,267597,La Liga,2014/2015,Barcelona,Luis Alberto Suárez Díaz,63,Head,Off T,0,0.3795092,0.81734926

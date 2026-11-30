@@ -1,0 +1,4 @@
+# Encoder choice: DeepSets (no attention between players) instead of the Transformer.
+extends: set
+name: set_deepsets
+model_args: {encoder: deepsets, d_model: 32, ff: 64, hidden: 32, dropout: 0.2}

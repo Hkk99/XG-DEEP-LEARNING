@@ -1,0 +1,81 @@
+{
+ "run_id": "mlp_women_s2",
+ "experiment": "mlp_women",
+ "model": "mlp",
+ "seed": 2,
+ "train_group": "women",
+ "train_fraction": 1.0,
+ "n_train": 13966,
+ "n_params": 18049,
+ "best_epoch": 40,
+ "epochs_run": 50,
+ "train_time_s": 7.2,
+ "val_logloss": 0.28407086300756657,
+ "val_brier": 0.08030182241978745,
+ "val_auc": 0.7456731388931203,
+ "val_ece": 0.012585385086971101,
+ "val_mean_pred": 0.10478941061543892,
+ "val_goal_rate": 0.09829197550757332,
+ "val_n": 3103,
+ "men_test_logloss": 0.3046315390620936,
+ "men_test_brier": 0.0891234747793897,
+ "men_test_auc": 0.7802751701838345,
+ "men_test_ece": 0.028090630760116315,
+ "men_test_mean_pred": 0.09228389506962681,
+ "men_test_goal_rate": 0.11326434619002822,
+ "men_test_n": 5315,
+ "women_test_logloss": 0.3124088912522485,
+ "women_test_brier": 0.08962599059565036,
+ "women_test_auc": 0.737158245469898,
+ "women_test_ece": 0.015343300905938653,
+ "women_test_mean_pred": 0.104865885560397,
+ "women_test_goal_rate": 0.11352084039308709,
+ "women_test_n": 2951,
+ "config": {
+  "name": "mlp_women",
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "split_seed": 42,
+  "split_fractions": {
+   "train": 0.7,
+   "val": 0.15,
+   "test": 0.15
+  },
+  "training": {
+   "loss": "bce",
+   "optimizer": "adam",
+   "lr": 0.001,
+   "batch_size": 256,
+   "max_epochs": 100,
+   "patience": 10,
+   "pos_weight": null,
+   "mirror_augment": false,
+   "weight_decay": 0.0
+  },
+  "train_group": "women",
+  "train_fraction": 1.0,
+  "model": "mlp",
+  "model_args": {
+   "hidden": [
+    128,
+    128
+   ],
+   "dropout": 0.2
+  }
+ },
+ "run_info": {
+  "python": "3.14.2",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "torch": "2.15.0",
+  "scikit-learn": "1.9.1",
+  "statsbombpy": "1.22.0",
+  "hardware": "CPU: Intel64 Family 6 Model 183 Stepping 1, GenuineIntel"
+ }
+}

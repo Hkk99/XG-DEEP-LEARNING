@@ -1,0 +1,20 @@
+# Shared settings. Per-model configs (mlp.yaml, cnn.yaml, set.yaml) copy these
+# and change only what differs.
+name: base
+seeds: [0, 1, 2, 3, 4]
+split_seed: 42
+split_fractions: {train: 0.70, val: 0.15, test: 0.15}
+
+training:
+  loss: bce
+  optimizer: adam
+  lr: 0.001
+  batch_size: 256
+  max_epochs: 100
+  patience: 10          # early stopping on validation log loss
+  pos_weight: null      # study factor: null vs ~9
+  mirror_augment: false # study factor: random flip of y across the centre line
+  weight_decay: 0.0
+
+train_group: men        # men | women (women = trained directly on women's data, transfer study)
+train_fraction: 1.0     # robustness study: 0.25 / 0.5 / 1.0 of the training matches

@@ -1,0 +1,4 @@
+# Study factor 1: class weighting. Goals weighted ~9x (non-goals / goals in train).
+extends: set
+name: set_posweight
+training: {pos_weight: 9.0}

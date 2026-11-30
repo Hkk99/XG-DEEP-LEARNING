@@ -1,0 +1,6 @@
+# Freeze-frame players as a set: [x, y, dx, dy to shooter, teammate, keeper]
+# -> 2-layer Transformer encoder -> masked mean + max pool -> head with shot features.
+extends: base
+name: set
+model: set
+model_args: {encoder: transformer, d_model: 32, n_layers: 2, n_heads: 4, ff: 64, hidden: 32, dropout: 0.2}

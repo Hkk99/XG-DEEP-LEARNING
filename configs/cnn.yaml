@@ -1,0 +1,7 @@
+# Attacking half rasterized to 40 x 80 with 4 channels (shooter, teammates,
+# defenders, goalkeeper); 3 conv blocks + a small dense head that also sees the
+# MLP's shot features.
+extends: base
+name: cnn
+model: cnn
+model_args: {channels: [8, 16, 8], hidden: 32, dropout: 0.2}

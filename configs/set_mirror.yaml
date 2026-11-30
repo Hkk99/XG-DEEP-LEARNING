@@ -1,0 +1,4 @@
+# Study factor 2: mirror augmentation, random flip of y across the centre line.
+extends: set
+name: set_mirror
+training: {mirror_augment: true}

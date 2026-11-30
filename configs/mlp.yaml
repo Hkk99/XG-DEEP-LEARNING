@@ -1,0 +1,6 @@
+# Baseline: hand-made features only (distance, angle, body part, shot type,
+# under pressure, first-time). No player positions.
+extends: base
+name: mlp
+model: mlp
+model_args: {hidden: [128, 128], dropout: 0.2}

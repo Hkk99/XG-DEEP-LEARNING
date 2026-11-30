@@ -1,0 +1,151 @@
+[cnn_women_s1] best epoch 6/16  val 0.2812  men test 0.2976 (auc 0.781)  330s
+75 runs in the grid, 75 still to do, 8 workers
+  done 1/75
+[cnn_women_s2] best epoch 7/17  val 0.2803  men test 0.2934 (auc 0.788)  349s
+  done 2/75
+[cnn_women_s0] best epoch 7/17  val 0.2817  men test 0.2950 (auc 0.787)  353s
+  done 3/75
+[cnn_s4] best epoch 4/14  val 0.2811  men test 0.2971 (auc 0.785)  498s
+  done 4/75
+[cnn_s2] best epoch 5/15  val 0.2811  men test 0.2943 (auc 0.793)  534s
+  done 5/75
+[cnn_s3] best epoch 5/15  val 0.2821  men test 0.2928 (auc 0.790)  546s
+  done 6/75
+[cnn_frac25_s0] best epoch 10/20  val 0.2951  men test 0.3088 (auc 0.762)  211s
+  done 7/75
+[cnn_s1] best epoch 6/16  val 0.2804  men test 0.2931 (auc 0.790)  582s
+  done 8/75
+[cnn_s0] best epoch 7/17  val 0.2843  men test 0.2956 (auc 0.783)  616s
+  done 9/75
+[cnn_women_s3] best epoch 6/16  val 0.2828  men test 0.2986 (auc 0.780)  299s
+  done 10/75
+[cnn_frac25_s1] best epoch 10/20  val 0.2925  men test 0.2977 (auc 0.783)  206s
+  done 11/75
+[cnn_women_s4] best epoch 9/19  val 0.2879  men test 0.3020 (auc 0.773)  359s
+  done 12/75
+[cnn_frac25_s3] best epoch 6/16  val 0.2971  men test 0.3068 (auc 0.762)  168s
+  done 13/75
+[cnn_frac25_s2] best epoch 8/18  val 0.2964  men test 0.3027 (auc 0.776)  189s
+  done 14/75
+[cnn_frac25_s4] best epoch 7/17  val 0.3004  men test 0.3196 (auc 0.728)  177s
+  done 15/75
+[cnn_frac50_s0] best epoch 7/17  val 0.2883  men test 0.2972 (auc 0.786)  292s
+  done 16/75
+[cnn_frac50_s1] best epoch 6/16  val 0.2821  men test 0.2975 (auc 0.786)  275s
+  done 17/75
+[cnn_frac50_s2] best epoch 7/17  val 0.2845  men test 0.2945 (auc 0.786)  286s
+  done 18/75
+[cnn_frac50_s4] best epoch 5/15  val 0.2874  men test 0.3037 (auc 0.770)  243s
+  done 19/75
+[cnn_frac50_s3] best epoch 8/18  val 0.2842  men test 0.2987 (auc 0.782)  272s
+  done 20/75
+[set_s2] best epoch 23/33  val 0.2743  men test 0.2899 (auc 0.799)  275s
+  done 21/75
+[set_s4] best epoch 13/23  val 0.2767  men test 0.2914 (auc 0.796)  169s
+  done 22/75
+[set_s0] best epoch 38/48  val 0.2740  men test 0.2884 (auc 0.801)  380s
+  done 23/75
+[set_women_s1] best epoch 30/40  val 0.2739  men test 0.2946 (auc 0.796)  145s
+  done 24/75
+[set_women_s2] best epoch 27/37  val 0.2739  men test 0.2932 (auc 0.796)  134s
+  done 25/75
+[set_women_s0] best epoch 43/53  val 0.2738  men test 0.2907 (auc 0.801)  207s
+  done 26/75
+[set_women_s3] best epoch 21/31  val 0.2744  men test 0.2940 (auc 0.795)  117s
+  done 27/75
+[set_s1] best epoch 49/59  val 0.2737  men test 0.2885 (auc 0.801)  458s
+  done 28/75
+[set_s3] best epoch 32/42  val 0.2735  men test 0.2873 (auc 0.804)  312s
+  done 29/75
+[set_frac25_s2] best epoch 30/40  val 0.2845  men test 0.3008 (auc 0.775)  85s
+  done 30/75
+[set_frac25_s1] best epoch 38/48  val 0.2800  men test 0.2942 (auc 0.793)  103s
+  done 31/75
+[set_frac25_s0] best epoch 39/49  val 0.2808  men test 0.2948 (auc 0.790)  109s
+  done 32/75
+[set_frac25_s3] best epoch 32/42  val 0.2805  men test 0.2972 (auc 0.784)  90s
+  done 33/75
+[set_women_s4] best epoch 30/40  val 0.2763  men test 0.2926 (auc 0.794)  161s
+  done 34/75
+[set_frac25_s4] best epoch 55/65  val 0.2791  men test 0.2931 (auc 0.793)  136s
+  done 35/75
+[set_posweight_s1] best epoch 1/11  val 0.5093  men test 0.5130 (auc 0.745)  81s
+  done 36/75
+[set_frac50_s1] best epoch 25/35  val 0.2788  men test 0.2924 (auc 0.794)  133s
+  done 37/75
+[set_frac50_s4] best epoch 23/33  val 0.2771  men test 0.2944 (auc 0.789)  125s
+  done 38/75
+[set_frac50_s3] best epoch 29/39  val 0.2750  men test 0.2904 (auc 0.798)  146s
+  done 39/75
+[set_posweight_s2] best epoch 3/13  val 0.5284  men test 0.5305 (auc 0.789)  94s
+  done 40/75
+[set_frac50_s0] best epoch 44/54  val 0.2758  men test 0.2882 (auc 0.803)  200s
+  done 41/75
+[set_frac50_s2] best epoch 40/50  val 0.2766  men test 0.2882 (auc 0.804)  186s
+  done 42/75
+[set_posweight_s0] best epoch 15/25  val 0.5022  men test 0.5038 (auc 0.801)  179s
+  done 43/75
+[set_posweight_s4] best epoch 2/12  val 0.4912  men test 0.4985 (auc 0.765)  84s
+  done 44/75
+[set_deepsets_s0] best epoch 26/36  val 0.2740  men test 0.2902 (auc 0.798)  26s
+  done 45/75
+[set_deepsets_s1] best epoch 48/58  val 0.2740  men test 0.2901 (auc 0.800)  42s
+  done 46/75
+[set_posweight_s3] best epoch 11/21  val 0.4992  men test 0.5040 (auc 0.798)  146s
+  done 47/75
+[set_deepsets_s2] best epoch 52/62  val 0.2728  men test 0.2897 (auc 0.798)  46s
+  done 48/75
+[mlp_s0] best epoch 13/23  val 0.2847  men test 0.3007 (auc 0.781)  7s
+  done 49/75
+[set_deepsets_s3] best epoch 40/50  val 0.2738  men test 0.2886 (auc 0.803)  35s
+  done 50/75
+[mlp_s1] best epoch 17/27  val 0.2846  men test 0.3010 (auc 0.781)  8s
+  done 51/75
+[mlp_s2] best epoch 11/21  val 0.2848  men test 0.3009 (auc 0.781)  6s
+  done 52/75
+[set_deepsets_s4] best epoch 49/59  val 0.2719  men test 0.2860 (auc 0.807)  41s
+  done 53/75
+[mlp_s4] best epoch 14/24  val 0.2846  men test 0.3007 (auc 0.781)  6s
+  done 54/75
+[mlp_s3] best epoch 34/44  val 0.2842  men test 0.3006 (auc 0.782)  12s
+  done 55/75
+[mlp_women_s0] best epoch 34/44  val 0.2825  men test 0.3042 (auc 0.782)  6s
+  done 56/75
+[mlp_women_s1] best epoch 42/52  val 0.2829  men test 0.3063 (auc 0.781)  8s
+  done 57/75
+[mlp_women_s2] best epoch 40/50  val 0.2841  men test 0.3046 (auc 0.780)  7s
+  done 58/75
+[mlp_frac25_s0] best epoch 14/24  val 0.2861  men test 0.3021 (auc 0.779)  2s
+  done 59/75
+[mlp_women_s4] best epoch 23/33  val 0.2842  men test 0.3071 (auc 0.779)  5s
+  done 60/75
+[mlp_frac25_s2] best epoch 8/18  val 0.2881  men test 0.3030 (auc 0.775)  1s
+  done 61/75
+[mlp_women_s3] best epoch 70/80  val 0.2830  men test 0.3050 (auc 0.782)  12s
+  done 62/75
+[mlp_frac25_s1] best epoch 39/49  val 0.2853  men test 0.3012 (auc 0.780)  4s
+  done 63/75
+[mlp_frac25_s3] best epoch 10/20  val 0.2858  men test 0.3029 (auc 0.778)  1s
+  done 64/75
+[mlp_frac25_s4] best epoch 18/28  val 0.2861  men test 0.3018 (auc 0.778)  2s
+  done 65/75
+[mlp_frac50_s2] best epoch 6/16  val 0.2857  men test 0.3020 (auc 0.781)  2s
+  done 66/75
+[mlp_frac50_s1] best epoch 13/23  val 0.2848  men test 0.3019 (auc 0.779)  3s
+  done 67/75
+[mlp_frac50_s0] best epoch 30/40  val 0.2848  men test 0.3014 (auc 0.780)  5s
+  done 68/75
+[mlp_frac50_s3] best epoch 16/26  val 0.2852  men test 0.3019 (auc 0.779)  3s
+  done 69/75
+[mlp_frac50_s4] best epoch 24/34  val 0.2850  men test 0.3008 (auc 0.781)  5s
+  done 70/75
+[set_mirror_s4] best epoch 15/25  val 0.2760  men test 0.2920 (auc 0.793)  160s
+  done 71/75
+[set_mirror_s1] best epoch 26/36  val 0.2741  men test 0.2887 (auc 0.801)  230s
+  done 72/75
+[set_mirror_s2] best epoch 40/50  val 0.2712  men test 0.2864 (auc 0.806)  276s
+  done 73/75
+[set_mirror_s0] best epoch 54/64  val 0.2722  men test 0.2875 (auc 0.802)  341s
+  done 74/75
+[set_mirror_s3] best epoch 49/59  val 0.2722  men test 0.2881 (auc 0.803)  299s
+  done 75/75
