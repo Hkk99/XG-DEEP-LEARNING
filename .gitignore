@@ -10,6 +10,4 @@ data/*
 !data/.gitkeep
 !data/splits.json
 
-# Large training artifacts
-results/checkpoints/
-*.pt
+# Checkpoints (results/checkpoints/*.pt, 5.8 MB in all) are committed on purpose.

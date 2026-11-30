@@ -6,7 +6,7 @@ better than one that only knows shot location and type?**
 Yes. On 5,315 held-out men's shots, a set model that reads the freeze frame
 (every player's position at the moment of the shot) lowers test log loss from
 **0.3008 → 0.2891** compared with an MLP on the classical xG features, and raises
-ROC-AUC from **0.781 → 0.800** (5 seeds each; paired t-test p = 0.0001). A CNN on
+ROC-AUC from **0.781 → 0.800** (5 seeds each; Welch t-test p = 7×10⁻⁵). A CNN on
 a rasterized pitch helps too, but less, and it is the least stable model. The gain
 carries over to women's football.
 
@@ -78,7 +78,7 @@ beats the MLP trained on all of it.
   training time, so attention between players adds little on this data.
 
 These choices were made on validation only; the reported set model is the
-pre-registered baseline configuration, so the test set was never used to pick it.
+baseline configuration, chosen before looking at any test results, so the test set was never used to pick it.
 
 ### Plots
 
@@ -128,6 +128,16 @@ Five seeds per setting. Trainable parameters are kept in the same range (17–20
 Every run logs its config, seed, metrics, package versions, hardware and training time
 to `results/runs.csv`. Experiments ran on CPU (24 threads), 75 runs in about 30 minutes with 8 parallel workers.
 
+**Significance.** Welch's t-test on men's test log loss across the 5 seeds of each model
+(`results/table_significance_men_test.csv`, made by `python -m src.evaluate`). Welch rather than
+a paired test, because seed k of one model and seed k of another share nothing.
+
+| Comparison | Mean difference in log loss | Welch p |
+|---|---|---|
+| Set model vs MLP | −0.0117 | 7.2×10⁻⁵ |
+| CNN vs MLP | −0.0062 | 1.5×10⁻³ |
+| Set model vs CNN | −0.0055 | 1.0×10⁻³ |
+
 ## Limitations
 
 - La Liga data covers Barcelona matches only, mostly the Messi era: the men's set is biased toward one team's shots.
@@ -148,6 +158,25 @@ python -m src.train --all --workers 8    # 75 runs: 3 models x 5 seeds x experim
 python -m src.evaluate                   # tables -> results/tables.md, plots -> results/plots/
 ```
 
+### Load a saved checkpoint
+
+The best weights of all 75 runs are in `results/checkpoints/<run_id>.pt` (5.8 MB in all), where
+`run_id` is the experiment name plus the seed, e.g. `set_s0`, `cnn_frac25_s3`. `load_model` rebuilds the
+architecture from the run's saved config (`results/runs/<run_id>.json`) and loads the weights:
+
+```python
+from src.train import load_model, get_data, split_index, predict
+from src.features import subset
+
+model = load_model("set_s0")                    # set model, seed 0, in eval mode
+shots, T = get_data()                            # needs data/shots.parquet (python -m src.data)
+idx = split_index(shots, "men", "test")
+xg = predict(model, subset(T, idx))              # one xG per men's test shot
+```
+
+This reproduces the logged test log loss exactly. Without the checkpoints, all 75 runs retrain
+from scratch in about 30 minutes on a CPU with `python -m src.train --all --workers 8`.
+
 One run: `python -m src.train --config set --seed 0`
 (override anything: `--set training.pos_weight=9 name=my_run`).
 
@@ -161,7 +190,7 @@ learning curves, study), `04_analysis` (results, transfer, robustness, error ana
 notebooks/   01_data, 02_features, 03_train, 04_analysis
 src/         data.py, features.py, models.py, train.py, evaluate.py, utils.py
 configs/     base.yaml + one YAML per model / study setting
-results/     tables (csv, md), plots/, runs/ (one JSON per run), history/, preds/, runs.csv
+results/     tables (csv, md), plots/, runs/ (one JSON per run), history/, preds/, checkpoints/, runs.csv
 ```
 
 ## Data

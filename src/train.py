@@ -14,7 +14,7 @@ Each run writes
     results/runs/<run_id>.json        config, seed, metrics, run info
     results/history/<run_id>.csv      train / val loss per epoch (learning curves)
     results/preds/<run_id>.parquet    test predictions (men's and women's test splits)
-    results/checkpoints/<run_id>.pt   best weights (git-ignored)
+    results/checkpoints/<run_id>.pt   best weights (load with load_model(run_id))
 and one row in results/runs.csv (via utils.log_run).
 """
 from __future__ import annotations
@@ -185,6 +185,15 @@ def save_run(run_id, cfg, result, preds, history=None, model=None):
         history.to_csv(RESULTS_DIR / "history" / f"{run_id}.csv", index=False)
     if model is not None:
         torch.save(model.state_dict(), RESULTS_DIR / "checkpoints" / f"{run_id}.pt")
+
+
+def load_model(run_id: str) -> nn.Module:
+    """Rebuild a trained model from results/runs/<run_id>.json and load its checkpoint."""
+    record = json.loads((RESULTS_DIR / "runs" / f"{run_id}.json").read_text())
+    model = build_model(record["config"])
+    state = torch.load(RESULTS_DIR / "checkpoints" / f"{run_id}.pt", map_location="cpu", weights_only=True)
+    model.load_state_dict(state)
+    return model.eval()
 
 
 def log(cfg, result):

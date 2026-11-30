@@ -44,3 +44,11 @@
 | pos_weight = 9 | 5 | 0.5061 ± 0.0141 | 0.767 ± 0.020 | 0.2641 ± 0.0121 | 6.4 ± 6.2 | 117 ± 44 |
 | mirror augmentation | 5 | 0.2732 ± 0.0019 | 0.792 ± 0.002 | 0.0112 ± 0.0021 | 36.8 ± 16.2 | 261 ± 69 |
 | DeepSets encoder | 5 | 0.2733 ± 0.0009 | 0.790 ± 0.002 | 0.0085 ± 0.0019 | 43.0 ± 10.5 | 38 ± 8 |
+
+### significance_men_test
+
+| comparison | seeds | mean difference | t | Welch p |
+|---|---|---|---|---|
+| Set model (Transformer) vs MLP (no positions) | 5 vs 5 | -0.0117 | -16.30 | 7.2e-05 |
+| CNN vs MLP (no positions) | 5 vs 5 | -0.0062 | -7.62 | 1.5e-03 |
+| Set model (Transformer) vs CNN | 5 vs 5 | -0.0055 | -5.08 | 1.0e-03 |
