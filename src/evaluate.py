@@ -150,26 +150,31 @@ def all_tables(runs: pd.DataFrame) -> dict[str, pd.DataFrame]:
                      "epochs to best": fmt(r.best_epoch.mean(), r.best_epoch.std(ddof=1), 1),
                      "train time (s)": fmt(r.train_time_s.mean(), r.train_time_s.std(ddof=1), 0)})
     t["study_set_val"] = pd.DataFrame(rows)
-    t["significance_men_test"] = significance(runs)
+    t["significance"] = significance(runs)
     return t
 
 
-def significance(runs: pd.DataFrame, metric: str = "men_test_logloss") -> pd.DataFrame:
+def significance(runs: pd.DataFrame) -> pd.DataFrame:
     """Welch's t-test on test log loss across the 5 seeds of two models.
 
     Welch (unequal variances, independent samples), not a paired test: seed k of
     one model and seed k of another share nothing, so pairing by seed is not justified.
+    Men's test: men-trained models. Women's test: men-trained (transfer) and women-trained.
     """
     from scipy import stats
     rows = []
-    for a, b in [("set", "mlp"), ("cnn", "mlp"), ("set", "cnn")]:
-        x, y = runs[runs.experiment == a][metric], runs[runs.experiment == b][metric]
-        if x.empty or y.empty:
-            continue
-        res = stats.ttest_ind(x, y, equal_var=False)
-        rows.append({"comparison": f"{MODEL_LABEL[a]} vs {MODEL_LABEL[b]}", "seeds": f"{len(x)} vs {len(y)}",
-                     "mean difference": f"{x.mean() - y.mean():+.4f}", "t": f"{res.statistic:.2f}",
-                     "Welch p": f"{res.pvalue:.1e}"})
+    for test, trained, suffix in [("men", "men", ""), ("women", "men", ""), ("women", "women", "_women")]:
+        metric = f"{test}_test_logloss"
+        for a, b in [("set", "mlp"), ("cnn", "mlp"), ("set", "cnn")]:
+            x = runs[runs.experiment == a + suffix][metric]
+            y = runs[runs.experiment == b + suffix][metric]
+            if x.empty or y.empty:
+                continue
+            res = stats.ttest_ind(x, y, equal_var=False)
+            rows.append({"test set": test, "trained on": trained,
+                         "comparison": f"{MODEL_LABEL[a]} vs {MODEL_LABEL[b]}", "seeds": f"{len(x)} vs {len(y)}",
+                         "mean difference": f"{x.mean() - y.mean():+.4f}", "t": f"{res.statistic:.2f}",
+                         "Welch p": f"{res.pvalue:.1e}"})
     return pd.DataFrame(rows)
 
 

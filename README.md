@@ -7,8 +7,8 @@ Yes. On 5,315 held-out men's shots, a set model that reads the freeze frame
 (every player's position at the moment of the shot) lowers test log loss from
 **0.3008 → 0.2891** compared with an MLP on the classical xG features, and raises
 ROC-AUC from **0.781 → 0.800** (5 seeds each; Welch t-test p = 7×10⁻⁵). A CNN on
-a rasterized pitch helps too, but less, and it is the least stable model. The gain
-carries over to women's football.
+a rasterized pitch helps too, but less, and it is the least stable model. The set
+model's gain carries over to women's football; the CNN's does not clearly (p = 0.34).
 
 Expected goals (xG) is the probability that a shot becomes a goal. This project
 compares three deep-learning architectures that see a shot in different ways, on
@@ -47,8 +47,9 @@ positioning details). It is a benchmark, not a like-for-like competitor.
 
 Models trained on men's shots transfer well: they lose at most 0.003 log loss
 against the same model trained on women's shots, though the men's training set is
-almost twice as large. The model ranking is the same as for men, and the set model
-still gives the largest gain from positions.
+almost twice as large. The set model is still clearly best (Welch p = 7×10⁻⁴ against
+the MLP). The CNN's edge over the MLP shrinks to 0.0013 and is not significant
+(p = 0.34), so on women's shots only the set model's gain from positions is established.
 
 ### Robustness: fraction of training matches (men's test log loss)
 
@@ -128,15 +129,17 @@ Five seeds per setting. Trainable parameters are kept in the same range (17–20
 Every run logs its config, seed, metrics, package versions, hardware and training time
 to `results/runs.csv`. Experiments ran on CPU (24 threads), 75 runs in about 30 minutes with 8 parallel workers.
 
-**Significance.** Welch's t-test on men's test log loss across the 5 seeds of each model
-(`results/table_significance_men_test.csv`, made by `python -m src.evaluate`). Welch rather than
+**Significance.** Welch's t-test on test log loss across the 5 seeds of each model
+(`results/table_significance.csv`, made by `python -m src.evaluate`). Welch rather than
 a paired test, because seed k of one model and seed k of another share nothing.
 
-| Comparison | Mean difference in log loss | Welch p |
-|---|---|---|
-| Set model vs MLP | −0.0117 | 7.2×10⁻⁵ |
-| CNN vs MLP | −0.0062 | 1.5×10⁻³ |
-| Set model vs CNN | −0.0055 | 1.0×10⁻³ |
+| Comparison | Men's test (men-trained) | Women's test (men-trained) | Women's test (women-trained) |
+|---|---|---|---|
+| Set model vs MLP | −0.0117, p = 7.2×10⁻⁵ | −0.0092, p = 7.3×10⁻⁴ | −0.0104, p = 9.7×10⁻⁴ |
+| CNN vs MLP | −0.0062, p = 1.5×10⁻³ | −0.0013, p = 0.34 | −0.0013, p = 0.33 |
+| Set model vs CNN | −0.0055, p = 1.0×10⁻³ | −0.0079, p = 1.1×10⁻³ | −0.0091, p = 7.4×10⁻⁴ |
+
+Entries are the mean difference in log loss (negative = first model better) and the Welch p-value.
 
 ## Limitations
 

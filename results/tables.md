@@ -45,10 +45,16 @@
 | mirror augmentation | 5 | 0.2732 ± 0.0019 | 0.792 ± 0.002 | 0.0112 ± 0.0021 | 36.8 ± 16.2 | 261 ± 69 |
 | DeepSets encoder | 5 | 0.2733 ± 0.0009 | 0.790 ± 0.002 | 0.0085 ± 0.0019 | 43.0 ± 10.5 | 38 ± 8 |
 
-### significance_men_test
+### significance
 
-| comparison | seeds | mean difference | t | Welch p |
-|---|---|---|---|---|
-| Set model (Transformer) vs MLP (no positions) | 5 vs 5 | -0.0117 | -16.30 | 7.2e-05 |
-| CNN vs MLP (no positions) | 5 vs 5 | -0.0062 | -7.62 | 1.5e-03 |
-| Set model (Transformer) vs CNN | 5 vs 5 | -0.0055 | -5.08 | 1.0e-03 |
+| test set | trained on | comparison | seeds | mean difference | t | Welch p |
+|---|---|---|---|---|---|---|
+| men | men | Set model (Transformer) vs MLP (no positions) | 5 vs 5 | -0.0117 | -16.30 | 7.2e-05 |
+| men | men | CNN vs MLP (no positions) | 5 vs 5 | -0.0062 | -7.62 | 1.5e-03 |
+| men | men | Set model (Transformer) vs CNN | 5 vs 5 | -0.0055 | -5.08 | 1.0e-03 |
+| women | men | Set model (Transformer) vs MLP (no positions) | 5 vs 5 | -0.0092 | -8.28 | 7.3e-04 |
+| women | men | CNN vs MLP (no positions) | 5 vs 5 | -0.0013 | -1.07 | 3.4e-01 |
+| women | men | Set model (Transformer) vs CNN | 5 vs 5 | -0.0079 | -4.95 | 1.1e-03 |
+| women | women | Set model (Transformer) vs MLP (no positions) | 5 vs 5 | -0.0104 | -7.99 | 9.7e-04 |
+| women | women | CNN vs MLP (no positions) | 5 vs 5 | -0.0013 | -1.09 | 3.3e-01 |
+| women | women | Set model (Transformer) vs CNN | 5 vs 5 | -0.0091 | -5.31 | 7.4e-04 |

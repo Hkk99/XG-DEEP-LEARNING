@@ -1,4 +1,0 @@
-comparison,seeds,mean difference,t,Welch p
-Set model (Transformer) vs MLP (no positions),5 vs 5,-0.0117,-16.30,7.2e-05
-CNN vs MLP (no positions),5 vs 5,-0.0062,-7.62,1.5e-03
-Set model (Transformer) vs CNN,5 vs 5,-0.0055,-5.08,1.0e-03
