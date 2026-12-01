@@ -1,4 +1,8 @@
-# xG Deep Learning
+# xG Deep Learning: Does Seeing the Defense Help?
+
+By **Harsh Katwala** · CSCI 167 Deep Learning · Fall 2026
+
+📄 [Report (PDF)](report/Does%20Seeing%20the%20Defense%20Help%20Deep%20Learning%20xG%20%E2%80%94%20Project%20Report.pdf) · 📊 [Slides (PDF)](presentation/Does%20Seeing%20the%20Defense%20Help%20Deep%20Learning%20xG.pdf) · [Slides (PowerPoint)](presentation/Does%20Seeing%20the%20Defense%20Help%20Deep%20Learning%20xG.pptx)
 
 **Does a model that sees where the defenders and goalkeeper stand predict goals
 better than one that only knows shot location and type?**
@@ -194,6 +198,8 @@ notebooks/   01_data, 02_features, 03_train, 04_analysis
 src/         data.py, features.py, models.py, train.py, evaluate.py, utils.py
 configs/     base.yaml + one YAML per model / study setting
 results/     tables (csv, md), plots/, runs/ (one JSON per run), history/, preds/, checkpoints/, runs.csv
+presentation/  slides (.pptx and .pdf)
+report/        project report (PDF)
 ```
 
 ## Data
